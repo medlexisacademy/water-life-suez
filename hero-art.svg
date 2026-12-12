@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" width="480" height="480" role="img" aria-label="">
+<title>مياه</title>
+<defs>
+<linearGradient id="hd" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#5BC4EC"/><stop offset="0.55" stop-color="#1FA9E0"/><stop offset="1" stop-color="#0F76B8"/>
+</linearGradient>
+<linearGradient id="hb" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#F2FBFF"/><stop offset="1" stop-color="#DCF1FC"/>
+</linearGradient>
+<clipPath id="hdc"><path d="M240 84 C240 84 128 214 128 290 C128 355 180 400 240 400 C300 400 352 355 352 290 C352 214 240 84 240 84 Z"/></clipPath>
+</defs>
+<circle cx="240" cy="238" r="200" fill="url(#hb)"/>
+<circle cx="240" cy="238" r="200" fill="none" stroke="#CFEAF8" stroke-width="2"/>
+<path d="M240 84 C240 84 128 214 128 290 C128 355 180 400 240 400 C300 400 352 355 352 290 C352 214 240 84 240 84 Z" fill="url(#hd)"/>
+<g clip-path="url(#hdc)" stroke="#FFFFFF" fill="none" stroke-linecap="round" opacity="0.95">
+<path d="M100 300 q22 -18 44 0 t44 0 t44 0 t44 0 t44 0 t44 0" stroke-width="13"/>
+<path d="M100 336 q22 -18 44 0 t44 0 t44 0 t44 0 t44 0 t44 0" stroke-width="9" opacity="0.75"/>
+</g>
+<g opacity="0.9">
+<path d="M392 148 C392 148 372 172 372 185 C372 196 381 204 392 204 C403 204 412 196 412 185 C412 172 392 148 392 148 Z" fill="#7FD3F2"/>
+<path d="M84 300 C84 300 68 320 68 330 C68 339 75 346 84 346 C93 346 100 339 100 330 C100 320 84 300 84 300 Z" fill="#9FE0F7"/>
+</g>
+<circle cx="392" cy="330" r="7" fill="#5BC4EC"/>
+<circle cx="96" cy="128" r="9" fill="#BEE9FB"/>
+<circle cx="416" cy="252" r="5" fill="#BEE9FB"/>
+</svg>
